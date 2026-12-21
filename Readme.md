@@ -24,7 +24,7 @@ The analysis covers January 2023 to November 2026 and includes exploratory data 
 - `Task1_EDA.ipynb` – Data preprocessing and exploratory analysis.
 - `Fremont_Bridge_Task1_Insight_Report.md` – Task 1 insight report.
 - `Fremont_Bridge_Task2_Technical_Report.pdf` – Task 2 forecasting report.
-- `images/` – Visualisations generated during the analysis.
+- `Fremont Bridge EDA visualizatios - Task 1 Charts
 
 ## Dataset
 Source: [Seattle Open Data – Fremont Bridge Bicycle Counter](https://cos-data.seattle.gov/d/65db-xm6k)
